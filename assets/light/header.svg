@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="166" viewBox="0 0 760 166" role="img" aria-label="SCIENTIFIC COMPUTING WORKSTATION" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <title>SCIENTIFIC COMPUTING WORKSTATION</title>
+  <desc>Computational Biology / Scientific Computing</desc>
+  <rect x="0.50" y="0.50" width="759" height="165" fill="#F7F8F2" stroke="#B3BDB1" />
+  <rect x="1" y="1" width="758" height="30" fill="#EEF0E8" />
+  <line x1="0" y1="31" x2="760" y2="31" stroke="#B3BDB1" />
+  <text x="14" y="20" fill="#38674A" font-size="12" text-anchor="start">SCIENTIFIC COMPUTING WORKSTATION</text>
+  <text x="746" y="20" fill="#4E6356" font-size="10" text-anchor="end">TTY 01</text>
+  <text x="21" y="65" fill="#23362C" font-size="28" text-anchor="start" font-weight="600">Anthony Egan</text>
+  <text x="22" y="88" fill="#38674A" font-size="13" text-anchor="start">Computational Biology / Scientific Computing</text>
+  <text x="22" y="107" fill="#23362C" font-size="12" text-anchor="start">Cornell University</text>
+  <text x="22" y="128" fill="#4E6356" font-size="10" text-anchor="start">Structural biology / Simulation / Cheminformatics / ML / HPC</text>
+  <text x="22" y="148" fill="#325D71" font-size="11" text-anchor="start">aiegan.com</text>
+  <line x1="546" y1="43" x2="546" y2="153" stroke="#B3BDB1" />
+  <line x1="637.95" y1="90.35" x2="650.97" y2="76.98" stroke="#a4b9a9" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="642.76" y1="104.80" x2="637.95" y2="90.35" stroke="#a2b7a7" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="650.97" y1="76.98" x2="637.51" y2="66.66" stroke="#9db3a2" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="642.65" y1="92.17" x2="642.76" y2="104.80" stroke="#97af9e" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="637.51" y1="66.66" x2="647.22" y2="54.03" stroke="#94ad9b" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="622.72" y1="94.41" x2="642.65" y2="92.17" stroke="#90aa97" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="625.66" y1="114.81" x2="622.72" y2="94.41" stroke="#8fa996" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="640.55" y1="112.99" x2="625.66" y2="114.81" stroke="#8aa592" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="647.22" y1="54.03" x2="649.55" y2="61.34" stroke="#88a491" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="622.19" y1="50.68" x2="624.32" y2="70.47" stroke="#829f8b" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="628.59" y1="100.76" x2="640.55" y2="112.99" stroke="#809e8a" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="639.05" y1="45.58" x2="622.19" y2="50.68" stroke="#809d89" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="649.55" y1="61.34" x2="639.05" y2="45.58" stroke="#7f9d88" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="613.15" y1="114.06" x2="628.59" y2="100.76" stroke="#7d9b86" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="625.68" y1="129.00" x2="613.15" y2="114.06" stroke="#7a9984" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="624.32" y1="70.47" x2="626.15" y2="64.92" stroke="#799883" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="607.99" y1="55.60" x2="599.60" y2="70.23" stroke="#759680" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="599.60" y1="70.23" x2="605.44" y2="85.08" stroke="#759580" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="632.50" y1="116.09" x2="625.68" y2="129.00" stroke="#73937e" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="626.15" y1="64.92" x2="607.99" y2="55.60" stroke="#72937d" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="613.31" y1="111.22" x2="632.50" y2="116.09" stroke="#6b8e77" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="605.44" y1="85.08" x2="608.65" y2="77.02" stroke="#6a8d76" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="608.00" y1="131.12" x2="613.31" y2="111.22" stroke="#698c75" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="683.91" y1="73.02" x2="664.86" y2="80.19" stroke="#678b74" stroke-width="1.00" stroke-linecap="round" />
+  <circle cx="683.91" cy="73.02" r="0.80" fill="#678b73" />
+  <line x1="624.50" y1="135.00" x2="608.00" y2="131.12" stroke="#658971" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="608.65" y1="77.02" x2="628.96" y2="80.16" stroke="#648870" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="641.21" y1="64.50" x2="658.58" y2="56.53" stroke="#638870" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="628.96" y1="80.16" x2="641.21" y2="64.50" stroke="#62876f" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="664.86" y1="80.19" x2="655.47" y2="88.71" stroke="#62876f" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="658.58" y1="56.53" x2="672.96" y2="51.48" stroke="#60866d" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="655.47" y1="88.71" x2="637.13" y2="97.88" stroke="#5c836a" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="672.96" y1="51.48" x2="691.12" y2="43.00" stroke="#5c826a" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="618.75" y1="120.65" x2="624.50" y2="135.00" stroke="#5c8269" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="691.12" y1="43.00" x2="700.79" y2="56.70" stroke="#598067" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="637.13" y1="97.88" x2="623.13" y2="101.49" stroke="#587f66" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="700.79" y1="56.70" x2="702.40" y2="76.99" stroke="#557d64" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="623.13" y1="101.49" x2="618.75" y2="120.65" stroke="#557d63" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="651.77" y1="112.39" x2="647.73" y2="120.05" stroke="#507a60" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="702.40" y1="76.99" x2="693.40" y2="83.43" stroke="#50795f" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="641.50" y1="94.94" x2="651.77" y2="112.39" stroke="#4a755a" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="693.40" y1="83.43" x2="673.33" y2="86.39" stroke="#4a755a" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="673.33" y1="86.39" x2="662.39" y2="84.81" stroke="#447055" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="634.47" y1="95.55" x2="641.50" y2="94.94" stroke="#447054" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="662.39" y1="84.81" x2="653.14" y2="100.78" stroke="#3b694d" stroke-width="1.00" stroke-linecap="round" />
+  <line x1="653.14" y1="100.78" x2="634.47" y2="95.55" stroke="#3a694c" stroke-width="1.00" stroke-linecap="round" />
+  <text x="738" y="150" fill="#4E6356" font-size="9" text-anchor="end">1CRN / RCSB</text>
+</svg>

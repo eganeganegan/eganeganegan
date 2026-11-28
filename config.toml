@@ -1,0 +1,87 @@
+[profile]
+login = "eganeganegan"
+name = "Anthony Egan"
+role = "Computational Biology / Scientific Computing"
+institution = "Cornell University"
+website = "https://aiegan.com"
+identifier = "TTY 01"
+interests = ["computational structural biology", "molecular simulation", "scientific machine learning", "cheminformatics", "high-performance computing"]
+featured = ["RibosomeAnalysis.jl", "ProteinTTY", "JlMol.jl", "EnsembleQL", "runwatch"]
+contribution_days = 365
+contribution_summaries = ["active_days", "peak_day", "peak_month"]
+monitor_limit = 12
+tree_style = "rectangular"
+archive_max_mb = 120
+
+[projects.RibosomeAnalysis]
+ci_workflow = "ci.yml"
+name = "RibosomeAnalysis.jl"
+category = "Structural biology"
+group = "Research software"
+summary = "Julia tools for ribosomal structures, antibiotic binding sites, and molecular dynamics trajectories."
+
+[projects.ProteinTTY]
+ci_workflow = "ci.yml"
+category = "Scientific visualization"
+group = "Research software"
+summary = "A C++ terminal viewer for molecular structures and trajectories."
+
+[projects.JlMol]
+name = "JlMol.jl"
+category = "Scientific visualization"
+group = "Research software"
+summary = "A native molecular viewer with a scriptable Julia runtime."
+
+[projects.EnsembleQL]
+ci_workflow = "ci.yml"
+category = "Molecular simulation"
+group = "Scientific computing"
+summary = "A declarative temporal query engine for molecular dynamics trajectories."
+
+[projects.runwatch]
+category = "HPC and systems"
+group = "Experimental projects"
+
+[similarity]
+linkage = "average"
+cosine = 1.0
+jaccard = 1.0
+language = 1.0
+tfidf = 2.0
+dependencies = 1.0
+
+[molecule]
+entries = ["1CRN", "1UBQ", "3UBE", "4HHB", "7K00", "4V9D"]
+fallback = "1CRN"
+camera = [-25, 15, 0]
+representation = "backbone"
+max_points = 4200
+export_png = true
+
+[ascii]
+backend = "auto"
+width = 72
+height = 21
+charset = " .:-=+*#%@"
+chains = []
+depth_shading = true
+# Optional standalone overrides
+# camera = [-25, 15, 0]
+# foreground = "#C4D0C7"
+# background = "#141B17"
+
+[dependencies]
+minimum_edges = 2
+minimum_shared = 2
+include_domains = true
+
+[literature]
+enabled = false
+per_query = 3
+days = 60
+queries = [
+  '"molecular dynamics" AND ("structural biology" OR "molecular simulation")',
+  '"ribosome" AND ("cryo-EM" OR "structural biology")',
+  '"protein design" AND ("machine learning" OR "structure-based drug design")',
+  '"molecular simulation" AND ("algorithms" OR "high performance computing")',
+]

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="201" viewBox="0 0 760 201" role="img" aria-label="SOURCE-CODE COMPOSITION" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <title>SOURCE-CODE COMPOSITION</title>
+  <desc>Physical source lines from scanned public default-branch revisions.</desc>
+  <rect x="0.50" y="0.50" width="759" height="200" fill="#141B17" stroke="#303D35" />
+  <rect x="1" y="1" width="758" height="30" fill="#0D1110" />
+  <line x1="0" y1="31" x2="760" y2="31" stroke="#303D35" />
+  <text x="14" y="20" fill="#8EB59A" font-size="12" text-anchor="start">SOURCE-CODE COMPOSITION</text>
+  <text x="746" y="20" fill="#91A196" font-size="10" text-anchor="end">4/5 SCANNED</text>
+  <text x="14" y="48" fill="#91A196" font-size="9" text-anchor="start">LANGUAGE</text>
+  <text x="190" y="48" fill="#91A196" font-size="9" text-anchor="start">SOURCE LINES</text>
+  <text x="450" y="48" fill="#91A196" font-size="9" text-anchor="start">CODE</text>
+  <text x="525" y="48" fill="#91A196" font-size="9" text-anchor="start">COMMENTS</text>
+  <text x="610" y="48" fill="#91A196" font-size="9" text-anchor="start">BLANK</text>
+  <text x="694" y="48" fill="#91A196" font-size="9" text-anchor="start">FILES</text>
+  <text x="14" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">C++</text>
+  <rect x="190" y="64" width="238" height="8" fill="#0D1110" />
+  <rect x="190" y="64" width="238.00" height="8" fill="#8EB59A" />
+  <text x="450" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">19,834</text>
+  <text x="525" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">52</text>
+  <text x="610" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">1,640</text>
+  <text x="694" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">106</text>
+  <text x="14" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">Julia</text>
+  <rect x="190" y="88" width="238" height="8" fill="#0D1110" />
+  <rect x="190" y="88" width="75.00" height="8" fill="#8EB59A" />
+  <text x="450" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">6,250</text>
+  <text x="525" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">10</text>
+  <text x="610" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">528</text>
+  <text x="694" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">57</text>
+  <text x="14" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">Python</text>
+  <rect x="190" y="112" width="238" height="8" fill="#0D1110" />
+  <rect x="190" y="112" width="26.68" height="8" fill="#8EB59A" />
+  <text x="450" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">2,223</text>
+  <text x="525" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">10</text>
+  <text x="610" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">388</text>
+  <text x="694" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">24</text>
+  <text x="14" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">C/C++ headers</text>
+  <rect x="190" y="136" width="238" height="8" fill="#0D1110" />
+  <rect x="190" y="136" width="11.39" height="8" fill="#8EB59A" />
+  <text x="450" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">949</text>
+  <text x="525" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">13</text>
+  <text x="610" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">192</text>
+  <text x="694" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">20</text>
+  <text x="14" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">CMake</text>
+  <rect x="190" y="160" width="238" height="8" fill="#0D1110" />
+  <rect x="190" y="160" width="1.25" height="8" fill="#8EB59A" />
+  <text x="450" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">104</text>
+  <text x="525" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">4</text>
+  <text x="610" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">9</text>
+  <text x="694" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">3</text>
+  <text x="14" y="191" fill="#91A196" font-size="9" text-anchor="start">Lexed line counts from GitHub source archives.</text>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="208" viewBox="0 0 760 208" role="img" aria-label="REPOSITORY SIMILARITY DENDROGRAM" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <title>REPOSITORY SIMILARITY DENDROGRAM</title>
+  <desc>Hierarchical clustering of observed repository features on a 0–1 distance scale.</desc>
+  <rect x="0.50" y="0.50" width="759" height="207" fill="#141B17" stroke="#303D35" />
+  <rect x="1" y="1" width="758" height="30" fill="#0D1110" />
+  <line x1="0" y1="31" x2="760" y2="31" stroke="#303D35" />
+  <text x="14" y="20" fill="#8EB59A" font-size="12" text-anchor="start">REPOSITORY SIMILARITY DENDROGRAM</text>
+  <text x="746" y="20" fill="#91A196" font-size="10" text-anchor="end">4 REPOSITORIES</text>
+  <line x1="540.00" y1="99" x2="322.29" y2="99" stroke="#BAA16F" />
+  <line x1="540.00" y1="123" x2="322.29" y2="123" stroke="#BAA16F" />
+  <line x1="322.29" y1="99" x2="322.29" y2="123" stroke="#BAA16F" />
+  <line x1="540.00" y1="75" x2="249.41" y2="75" stroke="#8EB59A" />
+  <line x1="322.29" y1="111.00" x2="249.41" y2="111.00" stroke="#BAA16F" />
+  <line x1="249.41" y1="75" x2="249.41" y2="111.00" stroke="#91A196" />
+  <line x1="540.00" y1="51" x2="79.49" y2="51" stroke="#829FAE" />
+  <line x1="249.41" y1="93.00" x2="79.49" y2="93.00" stroke="#91A196" />
+  <line x1="79.49" y1="51" x2="79.49" y2="93.00" stroke="#91A196" />
+  <text x="546.06" y="79" fill="#8EB59A" font-size="10" text-anchor="start">EnsembleQL</text>
+  <text x="546.06" y="127" fill="#BAA16F" font-size="10" text-anchor="start">JlMol.jl</text>
+  <text x="546.06" y="103" fill="#BAA16F" font-size="10" text-anchor="start">ProteinTTY</text>
+  <text x="546.06" y="55" fill="#829FAE" font-size="10" text-anchor="start">RibosomeAnalysis.jl</text>
+  <line x1="540.00" y1="165" x2="540.00" y2="169" stroke="#91A196" />
+  <text x="540.00" y="181" fill="#91A196" font-size="9" text-anchor="middle">0.00</text>
+  <line x1="413.75" y1="165" x2="413.75" y2="169" stroke="#91A196" />
+  <text x="413.75" y="181" fill="#91A196" font-size="9" text-anchor="middle">0.25</text>
+  <line x1="287.50" y1="165" x2="287.50" y2="169" stroke="#91A196" />
+  <text x="287.50" y="181" fill="#91A196" font-size="9" text-anchor="middle">0.50</text>
+  <line x1="161.25" y1="165" x2="161.25" y2="169" stroke="#91A196" />
+  <text x="161.25" y="181" fill="#91A196" font-size="9" text-anchor="middle">0.75</text>
+  <line x1="35.00" y1="165" x2="35.00" y2="169" stroke="#91A196" />
+  <text x="35.00" y="181" fill="#91A196" font-size="9" text-anchor="middle">1.00</text>
+  <line x1="35" y1="165" x2="540" y2="165" stroke="#303D35" />
+  <text x="562" y="178" fill="#91A196" font-size="9" text-anchor="start">linkage distance</text>
+  <text x="19" y="197" fill="#8EB59A" font-size="10" text-anchor="start">Molecular simulation</text>
+  <text x="265" y="197" fill="#BAA16F" font-size="10" text-anchor="start">Scientific visualization</text>
+  <text x="511" y="197" fill="#829FAE" font-size="10" text-anchor="start">Structural biology</text>
+</svg>

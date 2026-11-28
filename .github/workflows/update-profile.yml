@@ -1,0 +1,51 @@
+name: Refresh scientific workstation
+
+on:
+  schedule:
+    - cron: '23 9 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: refresh-profile-main
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.repository == 'eganeganegan/eganeganegan' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
+        with:
+          python-version: '3.12'
+          cache-dependency-glob: pyproject.toml
+      - uses: actions/cache@v4
+        with:
+          path: |
+            data/cache/source-v1
+            data/cache/pdb
+          key: workstation-data-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: workstation-data-v1-
+      - name: Build ProteinTTY
+        run: scripts/build-proteintty.sh "$RUNNER_TEMP/proteintty"
+      - name: Collect GitHub data and render profile
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          WORKSTATION_GITHUB_READ_TOKEN: ${{ secrets.WORKSTATION_GITHUB_READ_TOKEN }}
+        run: |
+          uv sync
+          uv run workstation --require-live
+      - name: Commit updated profile
+        run: |
+          git add -- README.md assets/dark assets/light
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'Refresh scientific workstation'
+          git push origin HEAD:main

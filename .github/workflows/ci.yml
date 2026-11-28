@@ -1,0 +1,29 @@
+name: Workstation CI
+
+on:
+  push:
+    paths-ignore:
+      - README.md
+      - assets/**
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
+        with:
+          python-version: '3.12'
+          cache-dependency-glob: pyproject.toml
+      - run: uv sync
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - name: Build pinned ProteinTTY
+        run: scripts/build-proteintty.sh "$RUNNER_TEMP/proteintty"
+      - run: uv run pytest
+      - run: uv run workstation --offline --pdb 1CRN --output "$RUNNER_TEMP/workstation"

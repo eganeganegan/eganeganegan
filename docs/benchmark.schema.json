@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scientific workstation benchmark measurements",
+  "oneOf": [
+    { "$ref": "#/$defs/run" },
+    { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/run" } }
+  ],
+  "$defs": {
+    "text": { "type": "string", "minLength": 1 },
+    "measurement": {
+      "type": "object",
+      "required": ["value", "unit"],
+      "additionalProperties": false,
+      "properties": {
+        "value": { "type": "number", "exclusiveMinimum": 0 },
+        "unit": { "$ref": "#/$defs/text" },
+        "stddev": { "type": ["number", "null"], "minimum": 0 }
+      }
+    },
+    "run": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["project", "benchmark", "suite", "mode", "metric", "hardware",
+                   "operating_system", "version", "commit", "compiler", "flags",
+                   "problem_size", "runtime", "throughput", "repetitions", "date", "label"],
+      "properties": {
+        "project": { "$ref": "#/$defs/text" },
+        "benchmark": { "$ref": "#/$defs/text" },
+        "suite": { "$ref": "#/$defs/text" },
+        "mode": { "enum": ["comparison", "speedup", "strong-scaling", "weak-scaling", "historical"] },
+        "metric": { "enum": ["runtime", "throughput", "memory"] },
+        "hardware": { "$ref": "#/$defs/text" },
+        "operating_system": { "$ref": "#/$defs/text" },
+        "version": { "$ref": "#/$defs/text" },
+        "commit": { "type": "string", "pattern": "^[a-fA-F0-9]{7,64}$" },
+        "compiler": { "$ref": "#/$defs/text" },
+        "flags": { "type": "array", "items": { "type": "string" } },
+        "problem_size": { "type": "object", "minProperties": 1 },
+        "runtime": { "$ref": "#/$defs/measurement" },
+        "throughput": { "oneOf": [{ "$ref": "#/$defs/measurement" }, { "type": "null" }] },
+        "memory": { "oneOf": [{ "$ref": "#/$defs/measurement" }, { "type": "null" }] },
+        "repetitions": { "type": "integer", "minimum": 1 },
+        "workers": { "type": "integer", "minimum": 1 },
+        "date": { "type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "label": { "$ref": "#/$defs/text" }
+      }
+    }
+  }
+}
