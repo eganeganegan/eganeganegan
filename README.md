@@ -120,7 +120,7 @@ Public GitHub data dated 2026-11-28 UTC. Commit counts cover the default branch 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/contributions.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/contributions.svg">
-  <img alt="GitHub contribution heatmap. 562 contributions" src="assets/light/contributions.svg" width="760">
+  <img alt="GitHub contribution heatmap. 0 contributions" src="assets/light/contributions.svg" width="760">
 </picture>
 
 <details>
@@ -133,14 +133,14 @@ Public GitHub data dated 2026-11-28 UTC. Commit counts cover the default branch 
 | 2026-01 | 0 |
 | 2026-02 | 0 |
 | 2026-03 | 0 |
-| 2026-04 | 155 |
-| 2026-05 | 21 |
-| 2026-06 | 4 |
+| 2026-04 | 0 |
+| 2026-05 | 0 |
+| 2026-06 | 0 |
 | 2026-07 | 0 |
-| 2026-08 | 51 |
-| 2026-09 | 171 |
-| 2026-10 | 106 |
-| 2026-11 | 54 |
+| 2026-08 | 0 |
+| 2026-09 | 0 |
+| 2026-10 | 0 |
+| 2026-11 | 0 |
 
 </details>
 
