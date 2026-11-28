@@ -14,12 +14,12 @@ Computational Biology / Scientific Computing at Cornell University. I build tool
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/molecule.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/molecule.svg">
-  <img alt="Orthographic view of RCSB structure 1CRN" src="assets/light/molecule.svg" width="760">
+  <img alt="Orthographic view of RCSB structure 7K00" src="assets/light/molecule.svg" width="760">
 </picture>
 
-**[1CRN](<https://www.rcsb.org/structure/1CRN>)** · WATER STRUCTURE OF A HYDROPHOBIC PROTEIN AT ATOMIC RESOLUTION. PENTAGON RINGS OF WATER MOLECULES IN CRYSTALS OF CRAMBIN
+**[7K00](<https://www.rcsb.org/structure/7K00>)** · Structure of the Bacterial Ribosome at 2 Angstrom Resolution
 
-X-RAY DIFFRACTION · 1.5 Å · 1 chain · 46 residues and 327 non-water atoms in the first deposited model.
+ELECTRON MICROSCOPY · 1.98 Å · 56 chains · 10,471 residues and 142,090 non-water atoms in the first deposited model.
 
 <details>
 <summary>Terminal molecular snapshot · ProteinTTY</summary>
@@ -40,9 +40,9 @@ ProteinTTY 0.14.0 / Cα trace. PNG exports [dark](assets/dark/molecule.png) · [
 
 | Project | Domain | Primary language | Last commit | Latest release |
 | :-- | :-- | :-- | :-- | :-- |
-| [RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl>) | Structural biology | Julia &#40;scanned&#41; | [2026-10-17](<https://github.com/eganeganegan/RibosomeAnalysis.jl/commit/2d7908bd482b6096e212266d22c010ae7a24efc0>) | Unavailable |
-| [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>) | Scientific visualization | C++ &#40;scanned&#41; | [2026-10-30](<https://github.com/eganeganegan/ProteinTTY/commit/9b00fafd32c704707ba11f402886e6cfa794c855>) | Unavailable |
-| [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>) | Scientific visualization | C++ &#40;scanned&#41; | [2026-11-11](<https://github.com/eganeganegan/JlMol.jl/commit/f934236f7510faea980718f8a4c0e8970e340b5e>) | Unavailable |
+| [RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl>) | Structural biology | Julia | [2026-10-17](<https://github.com/eganeganegan/RibosomeAnalysis.jl/commit/2d7908bd482b6096e212266d22c010ae7a24efc0>) | [v0.3.0](<https://github.com/eganeganegan/RibosomeAnalysis.jl/releases/tag/v0.3.0>) |
+| [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>) | Scientific visualization | C++ | [2026-10-30](<https://github.com/eganeganegan/ProteinTTY/commit/9b00fafd32c704707ba11f402886e6cfa794c855>) | Unavailable |
+| [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>) | Scientific visualization | C++ | [2026-11-11](<https://github.com/eganeganegan/JlMol.jl/commit/f934236f7510faea980718f8a4c0e8970e340b5e>) | Unavailable |
 
 - **[RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl>)** · Julia tools for ribosomal structures, antibiotic binding sites, and molecular dynamics trajectories.
 - **[ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>)** · A C++ terminal viewer for molecular structures and trajectories.
@@ -52,7 +52,7 @@ ProteinTTY 0.14.0 / Cα trace. PNG exports [dark](assets/dark/molecule.png) · [
 
 | Project | Domain | Primary language | Last commit | Latest release |
 | :-- | :-- | :-- | :-- | :-- |
-| [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL>) | Molecular simulation | C++ &#40;scanned&#41; | [2026-09-08](<https://github.com/eganeganegan/EnsembleQL/commit/ea4bd9da38f23d682d094f9bb885813f05678953>) | Unavailable |
+| [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL>) | Molecular simulation | C++ | [2026-09-08](<https://github.com/eganeganegan/EnsembleQL/commit/ea4bd9da38f23d682d094f9bb885813f05678953>) | [v0.1.0](<https://github.com/eganeganegan/EnsembleQL/releases/tag/v0.1.0>) |
 
 - **[EnsembleQL](<https://github.com/eganeganegan/EnsembleQL>)** · A declarative temporal query engine for molecular dynamics trajectories.
 
@@ -60,7 +60,7 @@ ProteinTTY 0.14.0 / Cα trace. PNG exports [dark](assets/dark/molecule.png) · [
 
 | Project | Domain | Primary language | Last commit | Latest release |
 | :-- | :-- | :-- | :-- | :-- |
-| [runwatch](<https://github.com/eganeganegan/runwatch>) | HPC and systems | Unavailable | Unavailable | Unavailable |
+| [runwatch](<https://github.com/eganeganegan/runwatch>) | HPC and systems | Rust | [2026-11-28](<https://github.com/eganeganegan/runwatch/commit/701d1bb236aecbdd0d9d3a2a6c170311d7254a36>) | Unavailable |
 
 
 <details>
@@ -68,11 +68,11 @@ ProteinTTY 0.14.0 / Cα trace. PNG exports [dark](assets/dark/molecule.png) · [
 
 | Project | GitHub description | Stars | License | Topics | Archived |
 | :-- | :-- | --: | :-- | :-- | :-- |
-| [RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl>) | Unavailable | Unavailable | MIT | Unavailable | No |
-| [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>) | Unavailable | Unavailable | MIT | Unavailable | No |
-| [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>) | Unavailable | Unavailable | MIT | Unavailable | No |
-| [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL>) | Unavailable | Unavailable | MIT | Unavailable | No |
-| [runwatch](<https://github.com/eganeganegan/runwatch>) | Unavailable | Unavailable | Unavailable | Unavailable | No |
+| [RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl>) | Reproducible Julia workflows for ribosome structure, binding-site, interaction, and trajectory analysis. | 1 | MIT | bioinformatics, julia, molecular-dynamics, ribosome, structural-biology | No |
+| [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>) | Unavailable | 1 | MIT | Unavailable | No |
+| [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>) | like imagine pymol but if it was worse and used julia for scripting instead of python | 1 | MIT | Unavailable | No |
+| [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL>) | Unavailable | 1 | MIT | Unavailable | No |
+| [runwatch](<https://github.com/eganeganegan/runwatch>) | Unavailable | 0 | MIT | Unavailable | No |
 
 </details>
 
@@ -101,11 +101,11 @@ Public GitHub data dated 2026-11-28 UTC. Commit counts cover the default branch 
 
 | Project | 30-day commits | Open issues | Open PRs | Latest release | Latest Actions run | Repository updated | Archived |
 | :-- | --: | --: | --: | :-- | :-- | :-- | :-- |
-| [RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl>) | 0 | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable | No |
-| [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>) | 1 | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable | No |
-| [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>) | 16 | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable | No |
-| [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL>) | 0 | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable | No |
-| [runwatch](<https://github.com/eganeganegan/runwatch>) | 0 | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable | No |
+| [RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl>) | 0 | 0 | 0 | [v0.3.0](<https://github.com/eganeganegan/RibosomeAnalysis.jl/releases/tag/v0.3.0>) | [success](<https://github.com/eganeganegan/RibosomeAnalysis.jl/actions/runs/39061846096>) | 2026-11-15 | No |
+| [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>) | 1 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/ProteinTTY/actions/runs/40987683886>) | 2026-10-30 | No |
+| [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>) | 16 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/JlMol.jl/actions/runs/42893912886>) | 2026-11-11 | No |
+| [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL>) | 0 | 0 | 0 | [v0.1.0](<https://github.com/eganeganegan/EnsembleQL/releases/tag/v0.1.0>) | [success](<https://github.com/eganeganegan/EnsembleQL/actions/runs/34245206316>) | 2026-09-11 | No |
+| [runwatch](<https://github.com/eganeganegan/runwatch>) | 1 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/runwatch/actions/runs/46122483417>) | 2026-11-28 | No |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/commits.svg">
@@ -117,7 +117,32 @@ Public GitHub data dated 2026-11-28 UTC. Commit counts cover the default branch 
 
 ## Contribution activity
 
-The contribution calendar is unavailable in this snapshot.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/contributions.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/contributions.svg">
+  <img alt="GitHub contribution heatmap. 562 contributions" src="assets/light/contributions.svg" width="760">
+</picture>
+
+<details>
+<summary>Monthly contribution totals</summary>
+
+| Month | Contributions |
+| :-- | --: |
+| 2025-11 | 0 |
+| 2025-12 | 0 |
+| 2026-01 | 0 |
+| 2026-02 | 0 |
+| 2026-03 | 0 |
+| 2026-04 | 155 |
+| 2026-05 | 21 |
+| 2026-06 | 4 |
+| 2026-07 | 0 |
+| 2026-08 | 51 |
+| 2026-09 | 171 |
+| 2026-10 | 106 |
+| 2026-11 | 54 |
+
+</details>
 
 ## Source-code composition
 
@@ -134,10 +159,11 @@ Lexed physical lines from available public default-branch revisions. Detected ve
 
 | Project | Source lines | Comment lines | Blank lines | Files | GitHub language bytes |
 | :-- | --: | --: | --: | --: | --: |
-| [RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl/tree/2d7908bd482b6096e212266d22c010ae7a24efc0>) | 5270 | 3 | 421 | 50 | Unavailable |
-| [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY/tree/9b00fafd32c704707ba11f402886e6cfa794c855>) | 7299 | 6 | 580 | 52 | Unavailable |
-| [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl/tree/f934236f7510faea980718f8a4c0e8970e340b5e>) | 10224 | 59 | 1029 | 58 | Unavailable |
-| [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL/tree/ea4bd9da38f23d682d094f9bb885813f05678953>) | 6567 | 21 | 727 | 50 | Unavailable |
+| [RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl/tree/2d7908bd482b6096e212266d22c010ae7a24efc0>) | 5270 | 3 | 421 | 50 | 196300 |
+| [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY/tree/9b00fafd32c704707ba11f402886e6cfa794c855>) | 7377 | 6 | 589 | 53 | 362492 |
+| [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl/tree/f934236f7510faea980718f8a4c0e8970e340b5e>) | 10470 | 66 | 1045 | 59 | 516119 |
+| [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL/tree/ea4bd9da38f23d682d094f9bb885813f05678953>) | 6713 | 28 | 736 | 51 | 335098 |
+| [runwatch](<https://github.com/eganeganegan/runwatch/tree/701d1bb236aecbdd0d9d3a2a6c170311d7254a36>) | 4258 | 25 | 63 | 14 | 150325 |
 
 </details>
 
