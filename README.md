@@ -14,12 +14,12 @@ Computational Biology / Scientific Computing at Cornell University. I build tool
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/molecule.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/molecule.svg">
-  <img alt="Orthographic view of RCSB structure 7K00" src="assets/light/molecule.svg" width="760">
+  <img alt="Orthographic view of RCSB structure 4V9D" src="assets/light/molecule.svg" width="760">
 </picture>
 
-**[7K00](<https://www.rcsb.org/structure/7K00>)** · Structure of the Bacterial Ribosome at 2 Angstrom Resolution
+**[4V9D](<https://www.rcsb.org/structure/4V9D>)** · Structures of the bacterial ribosome in classical and hybrid states of tRNA binding
 
-ELECTRON MICROSCOPY · 1.98 Å · 56 chains · 10,471 residues and 142,090 non-water atoms in the first deposited model.
+X-RAY DIFFRACTION · 3.0 Å · 109 chains · 21,408 residues and 290,627 non-water atoms in the first deposited model.
 
 <details>
 <summary>Terminal molecular snapshot · ProteinTTY</summary>
@@ -94,7 +94,7 @@ Hierarchical clustering of available repository features, including language com
   <img alt="Public repository activity and workflow status" src="assets/light/monitor.svg" width="760">
 </picture>
 
-Public GitHub data dated 2026-11-28 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
+Public GitHub data dated 2026-11-29 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
 
 <details>
 <summary>Activity and workflow details</summary>
@@ -102,7 +102,7 @@ Public GitHub data dated 2026-11-28 UTC. Commit counts cover the default branch 
 | Project | 30-day commits | Open issues | Open PRs | Latest release | Latest Actions run | Repository updated | Archived |
 | :-- | --: | --: | --: | :-- | :-- | :-- | :-- |
 | [RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl>) | 0 | 0 | 0 | [v0.3.0](<https://github.com/eganeganegan/RibosomeAnalysis.jl/releases/tag/v0.3.0>) | [success](<https://github.com/eganeganegan/RibosomeAnalysis.jl/actions/runs/39061846096>) | 2026-11-15 | No |
-| [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>) | 1 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/ProteinTTY/actions/runs/40987683886>) | 2026-10-30 | No |
+| [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>) | 0 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/ProteinTTY/actions/runs/40987683886>) | 2026-10-30 | No |
 | [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>) | 16 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/JlMol.jl/actions/runs/42893912886>) | 2026-11-11 | No |
 | [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL>) | 0 | 0 | 0 | [v0.1.0](<https://github.com/eganeganegan/EnsembleQL/releases/tag/v0.1.0>) | [success](<https://github.com/eganeganegan/EnsembleQL/actions/runs/34245206316>) | 2026-09-11 | No |
 | [runwatch](<https://github.com/eganeganegan/runwatch>) | 1 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/runwatch/actions/runs/46122483417>) | 2026-11-28 | No |
@@ -120,7 +120,7 @@ Public GitHub data dated 2026-11-28 UTC. Commit counts cover the default branch 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/contributions.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/contributions.svg">
-  <img alt="GitHub contribution heatmap. 0 contributions" src="assets/light/contributions.svg" width="760">
+  <img alt="GitHub contribution heatmap. 583 contributions" src="assets/light/contributions.svg" width="760">
 </picture>
 
 <details>
@@ -133,14 +133,14 @@ Public GitHub data dated 2026-11-28 UTC. Commit counts cover the default branch 
 | 2026-01 | 0 |
 | 2026-02 | 0 |
 | 2026-03 | 0 |
-| 2026-04 | 0 |
-| 2026-05 | 0 |
-| 2026-06 | 0 |
+| 2026-04 | 155 |
+| 2026-05 | 21 |
+| 2026-06 | 4 |
 | 2026-07 | 0 |
-| 2026-08 | 0 |
-| 2026-09 | 0 |
-| 2026-10 | 0 |
-| 2026-11 | 0 |
+| 2026-08 | 51 |
+| 2026-09 | 171 |
+| 2026-10 | 106 |
+| 2026-11 | 75 |
 
 </details>
 
