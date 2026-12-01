@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="310" viewBox="0 0 760 310" role="img" aria-label="PROJECT RELATIONSHIPS" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <title>PROJECT RELATIONSHIPS</title>
+  <desc>Manifest declarations, shared third-party packages, matching import names and curated research domains.</desc>
+  <rect x="0.50" y="0.50" width="759" height="309" fill="#F7F8F2" stroke="#B3BDB1" />
+  <rect x="1" y="1" width="758" height="30" fill="#EEF0E8" />
+  <line x1="0" y1="31" x2="760" y2="31" stroke="#B3BDB1" />
+  <text x="14" y="20" fill="#38674A" font-size="12" text-anchor="start">PROJECT RELATIONSHIPS</text>
+  <text x="746" y="20" fill="#4E6356" font-size="10" text-anchor="end">4 REPOSITORIES</text>
+  <line x1="628.94" y1="152.30" x2="623.02" y2="162.34" stroke="#325D71" stroke-dasharray="2 4">
+    <title>domain: Scientific visualization</title>
+  </line>
+  <line x1="146.04" y1="133.28" x2="122.00" y2="132.08" stroke="#775520" stroke-dasharray="6 4">
+    <title>shared: anyhow, libc, serde, serde-json, tokio</title>
+  </line>
+  <circle cx="628.94" cy="152.30" r="4" fill="#38674A" stroke="#EEF0E8" />
+  <text x="628.94" y="169.30" fill="#23362C" font-size="10" text-anchor="middle" paint-order="stroke" stroke="#F7F8F2" stroke-width="3">JlMol.jl</text>
+  <circle cx="623.02" cy="162.34" r="4" fill="#38674A" stroke="#EEF0E8" />
+  <text x="623.02" y="179.34" fill="#23362C" font-size="10" text-anchor="middle" paint-order="stroke" stroke="#F7F8F2" stroke-width="3">ProteinTTY</text>
+  <circle cx="146.04" cy="133.28" r="4" fill="#38674A" stroke="#EEF0E8" />
+  <text x="146.04" y="150.28" fill="#23362C" font-size="10" text-anchor="middle" paint-order="stroke" stroke="#F7F8F2" stroke-width="3">MeshCompute</text>
+  <circle cx="122.00" cy="132.08" r="4" fill="#38674A" stroke="#EEF0E8" />
+  <text x="122.00" y="149.08" fill="#23362C" font-size="10" text-anchor="middle" paint-order="stroke" stroke="#F7F8F2" stroke-width="3">runwatch</text>
+  <line x1="16" y1="285" x2="39" y2="285" stroke="#38674A" stroke-dasharray="none" />
+  <text x="46" y="288" fill="#23362C" font-size="9" text-anchor="start">Declared repo URL</text>
+  <line x1="201" y1="285" x2="224" y2="285" stroke="#775520" stroke-dasharray="6 4" />
+  <text x="231" y="288" fill="#23362C" font-size="9" text-anchor="start">Shared packages</text>
+  <line x1="386" y1="285" x2="409" y2="285" stroke="#325D71" stroke-dasharray="2 4" />
+  <text x="416" y="288" fill="#23362C" font-size="9" text-anchor="start">Shared domain</text>
+  <line x1="571" y1="285" x2="594" y2="285" stroke="#695171" stroke-dasharray="8 3 2 3" />
+  <text x="601" y="288" fill="#23362C" font-size="9" text-anchor="start">Import name match</text>
+</svg>
