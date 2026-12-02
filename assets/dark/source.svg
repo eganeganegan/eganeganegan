@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="297" viewBox="0 0 760 297" role="img" aria-label="SOURCE-CODE COMPOSITION" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="369" viewBox="0 0 760 369" role="img" aria-label="SOURCE-CODE COMPOSITION" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
   <title>SOURCE-CODE COMPOSITION</title>
   <desc>Physical source lines from scanned public default-branch revisions.</desc>
-  <rect x="0.50" y="0.50" width="759" height="296" fill="#141B17" stroke="#303D35" />
+  <rect x="0.50" y="0.50" width="759" height="368" fill="#141B17" stroke="#303D35" />
   <rect x="1" y="1" width="758" height="30" fill="#0D1110" />
   <line x1="0" y1="31" x2="760" y2="31" stroke="#303D35" />
   <text x="14" y="20" fill="#8EB59A" font-size="12" text-anchor="start">SOURCE-CODE COMPOSITION</text>
@@ -16,65 +16,86 @@
   <text x="14" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">Rust</text>
   <rect x="190" y="64" width="238" height="8" fill="#0D1110" />
   <rect x="190" y="64" width="238.00" height="8" fill="#8EB59A" />
-  <text x="450" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">34,204</text>
-  <text x="525" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">123</text>
-  <text x="610" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">1,209</text>
-  <text x="694" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">88</text>
+  <text x="450" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">39,135</text>
+  <text x="525" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">149</text>
+  <text x="610" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">1,244</text>
+  <text x="694" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">109</text>
   <text x="14" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">C++</text>
   <rect x="190" y="88" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="88" width="138.01" height="8" fill="#8EB59A" />
-  <text x="450" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">19,834</text>
-  <text x="525" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">52</text>
+  <rect x="190" y="88" width="121.43" height="8" fill="#8EB59A" />
+  <text x="450" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">19,967</text>
+  <text x="525" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">53</text>
   <text x="610" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">1,640</text>
-  <text x="694" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">106</text>
+  <text x="694" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">110</text>
   <text x="14" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">Julia</text>
   <rect x="190" y="112" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="112" width="43.49" height="8" fill="#8EB59A" />
-  <text x="450" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">6,250</text>
-  <text x="525" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">10</text>
-  <text x="610" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">528</text>
-  <text x="694" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">57</text>
+  <rect x="190" y="112" width="40.83" height="8" fill="#8EB59A" />
+  <text x="450" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">6,714</text>
+  <text x="525" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">13</text>
+  <text x="610" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">530</text>
+  <text x="694" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">65</text>
   <text x="14" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">Python</text>
   <rect x="190" y="136" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="136" width="23.98" height="8" fill="#8EB59A" />
-  <text x="450" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">3,446</text>
-  <text x="525" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">28</text>
-  <text x="610" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">539</text>
-  <text x="694" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">35</text>
+  <rect x="190" y="136" width="33.86" height="8" fill="#8EB59A" />
+  <text x="450" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">5,568</text>
+  <text x="525" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">40</text>
+  <text x="610" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">801</text>
+  <text x="694" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">51</text>
   <text x="14" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">C/C++ headers</text>
   <rect x="190" y="160" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="160" width="6.60" height="8" fill="#8EB59A" />
-  <text x="450" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">949</text>
-  <text x="525" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">13</text>
+  <rect x="190" y="160" width="5.98" height="8" fill="#8EB59A" />
+  <text x="450" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">984</text>
+  <text x="525" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">32</text>
   <text x="610" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">192</text>
-  <text x="694" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">20</text>
+  <text x="694" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">21</text>
   <text x="14" y="193" fill="#C4D0C7" font-size="10" text-anchor="start">CMake</text>
   <rect x="190" y="184" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="184" width="3.99" height="8" fill="#8EB59A" />
-  <text x="450" y="193" fill="#C4D0C7" font-size="10" text-anchor="start">574</text>
+  <rect x="190" y="184" width="3.61" height="8" fill="#8EB59A" />
+  <text x="450" y="193" fill="#C4D0C7" font-size="10" text-anchor="start">593</text>
   <text x="525" y="193" fill="#C4D0C7" font-size="10" text-anchor="start">18</text>
   <text x="610" y="193" fill="#C4D0C7" font-size="10" text-anchor="start">43</text>
-  <text x="694" y="193" fill="#C4D0C7" font-size="10" text-anchor="start">6</text>
-  <text x="14" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">Objective-C / MATLAB</text>
+  <text x="694" y="193" fill="#C4D0C7" font-size="10" text-anchor="start">7</text>
+  <text x="14" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">C</text>
   <rect x="190" y="208" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="208" width="1.36" height="8" fill="#8EB59A" />
-  <text x="450" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">196</text>
+  <rect x="190" y="208" width="1.43" height="8" fill="#8EB59A" />
+  <text x="450" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">235</text>
   <text x="525" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">2</text>
-  <text x="610" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">8</text>
-  <text x="694" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">1</text>
-  <text x="14" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">C</text>
+  <text x="610" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">3</text>
+  <text x="694" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">4</text>
+  <text x="14" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">Objective-C / MATLAB</text>
   <rect x="190" y="232" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="232" width="1.08" height="8" fill="#8EB59A" />
-  <text x="450" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">155</text>
+  <rect x="190" y="232" width="1.19" height="8" fill="#8EB59A" />
+  <text x="450" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">196</text>
   <text x="525" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">2</text>
-  <text x="610" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">2</text>
-  <text x="694" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">2</text>
+  <text x="610" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">8</text>
+  <text x="694" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">1</text>
   <text x="14" y="265" fill="#C4D0C7" font-size="10" text-anchor="start">SQL</text>
   <rect x="190" y="256" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="256" width="0.43" height="8" fill="#8EB59A" />
-  <text x="450" y="265" fill="#C4D0C7" font-size="10" text-anchor="start">62</text>
+  <rect x="190" y="256" width="0.81" height="8" fill="#8EB59A" />
+  <text x="450" y="265" fill="#C4D0C7" font-size="10" text-anchor="start">133</text>
   <text x="525" y="265" fill="#C4D0C7" font-size="10" text-anchor="start">0</text>
   <text x="610" y="265" fill="#C4D0C7" font-size="10" text-anchor="start">5</text>
-  <text x="694" y="265" fill="#C4D0C7" font-size="10" text-anchor="start">2</text>
-  <text x="14" y="287" fill="#91A196" font-size="9" text-anchor="start">Lexed line counts from GitHub source archives.</text>
+  <text x="694" y="265" fill="#C4D0C7" font-size="10" text-anchor="start">3</text>
+  <text x="14" y="289" fill="#C4D0C7" font-size="10" text-anchor="start">JavaScript</text>
+  <rect x="190" y="280" width="238" height="8" fill="#0D1110" />
+  <rect x="190" y="280" width="0.30" height="8" fill="#8EB59A" />
+  <text x="450" y="289" fill="#C4D0C7" font-size="10" text-anchor="start">50</text>
+  <text x="525" y="289" fill="#C4D0C7" font-size="10" text-anchor="start">0</text>
+  <text x="610" y="289" fill="#C4D0C7" font-size="10" text-anchor="start">0</text>
+  <text x="694" y="289" fill="#C4D0C7" font-size="10" text-anchor="start">1</text>
+  <text x="14" y="313" fill="#C4D0C7" font-size="10" text-anchor="start">HTML</text>
+  <rect x="190" y="304" width="238" height="8" fill="#0D1110" />
+  <rect x="190" y="304" width="0.09" height="8" fill="#8EB59A" />
+  <text x="450" y="313" fill="#C4D0C7" font-size="10" text-anchor="start">15</text>
+  <text x="525" y="313" fill="#C4D0C7" font-size="10" text-anchor="start">0</text>
+  <text x="610" y="313" fill="#C4D0C7" font-size="10" text-anchor="start">0</text>
+  <text x="694" y="313" fill="#C4D0C7" font-size="10" text-anchor="start">1</text>
+  <text x="14" y="337" fill="#C4D0C7" font-size="10" text-anchor="start">CSS</text>
+  <rect x="190" y="328" width="238" height="8" fill="#0D1110" />
+  <rect x="190" y="328" width="0.01" height="8" fill="#8EB59A" />
+  <text x="450" y="337" fill="#C4D0C7" font-size="10" text-anchor="start">1</text>
+  <text x="525" y="337" fill="#C4D0C7" font-size="10" text-anchor="start">0</text>
+  <text x="610" y="337" fill="#C4D0C7" font-size="10" text-anchor="start">0</text>
+  <text x="694" y="337" fill="#C4D0C7" font-size="10" text-anchor="start">1</text>
+  <text x="14" y="359" fill="#91A196" font-size="9" text-anchor="start">Lexed line counts from GitHub source archives.</text>
 </svg>

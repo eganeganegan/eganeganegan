@@ -14,12 +14,12 @@ Computational Biology / Scientific Computing at Cornell University. I build tool
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/molecule.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/molecule.svg">
-  <img alt="Orthographic view of RCSB structure 1UBQ" src="assets/light/molecule.svg" width="760">
+  <img alt="Orthographic view of RCSB structure 3UBE" src="assets/light/molecule.svg" width="760">
 </picture>
 
-**[1UBQ](<https://www.rcsb.org/structure/1UBQ>)** · STRUCTURE OF UBIQUITIN REFINED AT 1.8 ANGSTROMS RESOLUTION
+**[3UBE](<https://www.rcsb.org/structure/3UBE>)** · Influenza hemagglutinin from the 2009 pandemic in complex with ligand LSTc
 
-X-RAY DIFFRACTION · 1.8 Å · 1 chain · 76 residues and 602 non-water atoms in the first deposited model.
+X-RAY DIFFRACTION · 2.150 Å · 18 chains · 2,978 residues and 23,710 non-water atoms in the first deposited model.
 
 <details>
 <summary>Terminal molecular snapshot · ProteinTTY</summary>
@@ -67,7 +67,7 @@ ProteinTTY 0.14.0 / Cα trace. PNG exports [dark](assets/dark/molecule.png) · [
 
 | Project | Domain | Primary language | Last commit | Latest release |
 | :-- | :-- | :-- | :-- | :-- |
-| [MeshCompute](<https://github.com/eganeganegan/MeshCompute>) | Unclassified | Rust | [2026-12-01](<https://github.com/eganeganegan/MeshCompute/commit/fd49becb80cb2c403411675e458d9e5210ee316c>) | Unavailable |
+| [MeshCompute](<https://github.com/eganeganegan/MeshCompute>) | Unclassified | Rust | [2026-12-01](<https://github.com/eganeganegan/MeshCompute/commit/ba8c1ebd1efc18d7885fcfea368611b82cb3ee37>) | Unavailable |
 
 - **[MeshCompute](<https://github.com/eganeganegan/MeshCompute>)** · A Rust platform for scheduling and running scientific and general-purpose batch jobs across heterogeneous macOS and Linux workers.
 
@@ -103,7 +103,7 @@ Hierarchical clustering of available repository features, including language com
   <img alt="Public repository activity and workflow status" src="assets/light/monitor.svg" width="760">
 </picture>
 
-Public GitHub data dated 2026-12-01 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
+Public GitHub data dated 2026-12-02 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
 
 <details>
 <summary>Activity and workflow details</summary>
@@ -115,7 +115,7 @@ Public GitHub data dated 2026-12-01 UTC. Commit counts cover the default branch 
 | [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>) | 16 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/JlMol.jl/actions/runs/42893912886>) | 2026-11-11 | No |
 | [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL>) | 0 | 0 | 0 | [v0.1.0](<https://github.com/eganeganegan/EnsembleQL/releases/tag/v0.1.0>) | [success](<https://github.com/eganeganegan/EnsembleQL/actions/runs/34245206316>) | 2026-09-11 | No |
 | [runwatch](<https://github.com/eganeganegan/runwatch>) | 1 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/runwatch/actions/runs/46122483417>) | 2026-11-28 | No |
-| [MeshCompute](<https://github.com/eganeganegan/MeshCompute>) | 40 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/MeshCompute/actions/runs/46595483415>) | 2026-12-01 | No |
+| [MeshCompute](<https://github.com/eganeganegan/MeshCompute>) | 52 | 0 | 2 | Unavailable | [success](<https://github.com/eganeganegan/MeshCompute/actions/runs/46670602703>) | 2026-12-01 | No |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/commits.svg">
@@ -130,7 +130,7 @@ Public GitHub data dated 2026-12-01 UTC. Commit counts cover the default branch 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/contributions.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/contributions.svg">
-  <img alt="GitHub contribution heatmap. 614 contributions" src="assets/light/contributions.svg" width="760">
+  <img alt="GitHub contribution heatmap. 630 contributions" src="assets/light/contributions.svg" width="760">
 </picture>
 
 <details>
@@ -150,7 +150,7 @@ Public GitHub data dated 2026-12-01 UTC. Commit counts cover the default branch 
 | 2026-09 | 171 |
 | 2026-10 | 106 |
 | 2026-11 | 102 |
-| 2026-12 | 4 |
+| 2026-12 | 20 |
 
 </details>
 
@@ -174,7 +174,7 @@ Lexed physical lines from available public default-branch revisions. Detected ve
 | [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl/tree/f934236f7510faea980718f8a4c0e8970e340b5e>) | 10470 | 66 | 1045 | 59 | 516119 |
 | [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL/tree/ea4bd9da38f23d682d094f9bb885813f05678953>) | 6713 | 28 | 736 | 51 | 335098 |
 | [runwatch](<https://github.com/eganeganegan/runwatch/tree/701d1bb236aecbdd0d9d3a2a6c170311d7254a36>) | 4258 | 25 | 63 | 14 | 150325 |
-| [MeshCompute](<https://github.com/eganeganegan/MeshCompute/tree/fd49becb80cb2c403411675e458d9e5210ee316c>) | 31582 | 120 | 1312 | 90 | 1123745 |
+| [MeshCompute](<https://github.com/eganeganegan/MeshCompute/tree/ba8c1ebd1efc18d7885fcfea368611b82cb3ee37>) | 39503 | 181 | 1612 | 147 | 1431423 |
 
 </details>
 
@@ -191,8 +191,10 @@ Lexed physical lines from available public default-branch revisions. Detected ve
 
 | Projects | Evidence type | Evidence |
 | :-- | :-- | :-- |
+| JlMol.jl / MeshCompute | Shared packages | libdl, linearalgebra |
 | JlMol.jl / ProteinTTY | Shared research domain | Scientific visualization |
-| MeshCompute / runwatch | Shared packages | anyhow, libc, serde, serde-json, tokio |
+| MeshCompute / RibosomeAnalysis.jl | Shared packages | json3, linearalgebra, sha |
+| MeshCompute / runwatch | Shared packages | anyhow, libc, serde, serde-json, tokio, tracing |
 
 </details>
 
