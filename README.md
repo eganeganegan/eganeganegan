@@ -14,12 +14,12 @@ Computational Biology / Scientific Computing at Cornell University. I build tool
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/molecule.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/molecule.svg">
-  <img alt="Orthographic view of RCSB structure 4HHB" src="assets/light/molecule.svg" width="760">
+  <img alt="Orthographic view of RCSB structure 7K00" src="assets/light/molecule.svg" width="760">
 </picture>
 
-**[4HHB](<https://www.rcsb.org/structure/4HHB>)** · THE CRYSTAL STRUCTURE OF HUMAN DEOXYHAEMOGLOBIN AT 1.74 ANGSTROMS RESOLUTION
+**[7K00](<https://www.rcsb.org/structure/7K00>)** · Structure of the Bacterial Ribosome at 2 Angstrom Resolution
 
-X-RAY DIFFRACTION · 1.74 Å · 4 chains · 580 residues and 4,558 non-water atoms in the first deposited model.
+ELECTRON MICROSCOPY · 1.98 Å · 56 chains · 10,471 residues and 142,090 non-water atoms in the first deposited model.
 
 <details>
 <summary>Terminal molecular snapshot · ProteinTTY</summary>
@@ -60,14 +60,14 @@ ProteinTTY 0.14.0 / Cα trace. PNG exports [dark](assets/dark/molecule.png) · [
 
 | Project | Domain | Primary language | Last commit | Latest release |
 | :-- | :-- | :-- | :-- | :-- |
-| [runwatch](<https://github.com/eganeganegan/runwatch>) | HPC and systems | Rust | [2026-11-28](<https://github.com/eganeganegan/runwatch/commit/701d1bb236aecbdd0d9d3a2a6c170311d7254a36>) | Unavailable |
+| [runwatch](<https://github.com/eganeganegan/runwatch>) | HPC and systems | Rust | [2026-12-04](<https://github.com/eganeganegan/runwatch/commit/bf950c14d823e824798157f1374d40d30cccedf4>) | Unavailable |
 
 
 ### Other public software
 
 | Project | Domain | Primary language | Last commit | Latest release |
 | :-- | :-- | :-- | :-- | :-- |
-| [MeshCompute](<https://github.com/eganeganegan/MeshCompute>) | Unclassified | Rust | [2026-12-03](<https://github.com/eganeganegan/MeshCompute/commit/f2b6143aca6383dca6f610432a6aa503658844f6>) | Unavailable |
+| [MeshCompute](<https://github.com/eganeganegan/MeshCompute>) | Unclassified | Rust | [2026-12-04](<https://github.com/eganeganegan/MeshCompute/commit/bb7e69c7795c0a5f462232bb29aa422e6ce72d96>) | Unavailable |
 
 - **[MeshCompute](<https://github.com/eganeganegan/MeshCompute>)** · A Rust platform for scheduling and running scientific and general-purpose batch jobs across heterogeneous macOS and Linux workers.
 
@@ -103,7 +103,7 @@ Hierarchical clustering of available repository features, including language com
   <img alt="Public repository activity and workflow status" src="assets/light/monitor.svg" width="760">
 </picture>
 
-Public GitHub data dated 2026-12-03 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
+Public GitHub data dated 2026-12-04 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
 
 <details>
 <summary>Activity and workflow details</summary>
@@ -114,8 +114,8 @@ Public GitHub data dated 2026-12-03 UTC. Commit counts cover the default branch 
 | [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>) | 0 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/ProteinTTY/actions/runs/40987683886>) | 2026-10-30 | No |
 | [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>) | 16 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/JlMol.jl/actions/runs/42893912886>) | 2026-11-11 | No |
 | [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL>) | 0 | 0 | 0 | [v0.1.0](<https://github.com/eganeganegan/EnsembleQL/releases/tag/v0.1.0>) | [success](<https://github.com/eganeganegan/EnsembleQL/actions/runs/34245206316>) | 2026-09-11 | No |
-| [runwatch](<https://github.com/eganeganegan/runwatch>) | 1 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/runwatch/actions/runs/46122483417>) | 2026-11-28 | No |
-| [MeshCompute](<https://github.com/eganeganegan/MeshCompute>) | 65 | 0 | 1 | Unavailable | [success](<https://github.com/eganeganegan/MeshCompute/actions/runs/47026882112>) | 2026-12-01 | No |
+| [runwatch](<https://github.com/eganeganegan/runwatch>) | 2 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/runwatch/actions/runs/47249604528>) | 2026-11-28 | No |
+| [MeshCompute](<https://github.com/eganeganegan/MeshCompute>) | 82 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/MeshCompute/actions/runs/47259046191>) | 2026-12-01 | No |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/commits.svg">
@@ -130,7 +130,7 @@ Public GitHub data dated 2026-12-03 UTC. Commit counts cover the default branch 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/contributions.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/contributions.svg">
-  <img alt="GitHub contribution heatmap. 645 contributions" src="assets/light/contributions.svg" width="760">
+  <img alt="GitHub contribution heatmap. 669 contributions" src="assets/light/contributions.svg" width="760">
 </picture>
 
 <details>
@@ -149,8 +149,8 @@ Public GitHub data dated 2026-12-03 UTC. Commit counts cover the default branch 
 | 2026-08 | 51 |
 | 2026-09 | 171 |
 | 2026-10 | 106 |
-| 2026-11 | 102 |
-| 2026-12 | 35 |
+| 2026-11 | 101 |
+| 2026-12 | 60 |
 
 </details>
 
@@ -173,8 +173,8 @@ Lexed physical lines from available public default-branch revisions. Detected ve
 | [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY/tree/9b00fafd32c704707ba11f402886e6cfa794c855>) | 7377 | 6 | 589 | 53 | 362492 |
 | [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl/tree/f934236f7510faea980718f8a4c0e8970e340b5e>) | 10470 | 66 | 1045 | 59 | 516119 |
 | [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL/tree/ea4bd9da38f23d682d094f9bb885813f05678953>) | 6713 | 28 | 736 | 51 | 335098 |
-| [runwatch](<https://github.com/eganeganegan/runwatch/tree/701d1bb236aecbdd0d9d3a2a6c170311d7254a36>) | 4258 | 25 | 63 | 14 | 150325 |
-| [MeshCompute](<https://github.com/eganeganegan/MeshCompute/tree/f2b6143aca6383dca6f610432a6aa503658844f6>) | 42709 | 199 | 1707 | 155 | 1548312 |
+| [runwatch](<https://github.com/eganeganegan/runwatch/tree/bf950c14d823e824798157f1374d40d30cccedf4>) | 4258 | 25 | 63 | 14 | 150325 |
+| [MeshCompute](<https://github.com/eganeganegan/MeshCompute/tree/bb7e69c7795c0a5f462232bb29aa422e6ce72d96>) | 49065 | 225 | 2196 | 173 | 1790799 |
 
 </details>
 

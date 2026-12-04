@@ -16,31 +16,31 @@
   <text x="14" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">Rust</text>
   <rect x="190" y="64" width="238" height="8" fill="#0D1110" />
   <rect x="190" y="64" width="238.00" height="8" fill="#8EB59A" />
-  <text x="450" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">41,835</text>
+  <text x="450" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">41,849</text>
   <text x="525" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">165</text>
-  <text x="610" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">1,316</text>
+  <text x="610" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">1,320</text>
   <text x="694" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">115</text>
   <text x="14" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">C++</text>
   <rect x="190" y="88" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="88" width="113.59" height="8" fill="#8EB59A" />
+  <rect x="190" y="88" width="113.55" height="8" fill="#8EB59A" />
   <text x="450" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">19,967</text>
   <text x="525" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">53</text>
   <text x="610" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">1,640</text>
   <text x="694" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">110</text>
-  <text x="14" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">Julia</text>
+  <text x="14" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">Python</text>
   <rect x="190" y="112" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="112" width="38.20" height="8" fill="#8EB59A" />
-  <text x="450" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">6,714</text>
-  <text x="525" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">13</text>
-  <text x="610" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">530</text>
-  <text x="694" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">65</text>
-  <text x="14" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">Python</text>
+  <rect x="190" y="112" width="70.61" height="8" fill="#8EB59A" />
+  <text x="450" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">12,416</text>
+  <text x="525" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">68</text>
+  <text x="610" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">1,309</text>
+  <text x="694" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">71</text>
+  <text x="14" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">Julia</text>
   <rect x="190" y="136" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="136" width="34.56" height="8" fill="#8EB59A" />
-  <text x="450" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">6,074</text>
-  <text x="525" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">42</text>
-  <text x="610" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">824</text>
-  <text x="694" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">53</text>
+  <rect x="190" y="136" width="38.18" height="8" fill="#8EB59A" />
+  <text x="450" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">6,714</text>
+  <text x="525" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">13</text>
+  <text x="610" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">530</text>
+  <text x="694" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">65</text>
   <text x="14" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">C/C++ headers</text>
   <rect x="190" y="160" width="238" height="8" fill="#0D1110" />
   <rect x="190" y="160" width="5.60" height="8" fill="#8EB59A" />
@@ -64,7 +64,7 @@
   <text x="694" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">4</text>
   <text x="14" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">Objective-C / MATLAB</text>
   <rect x="190" y="232" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="232" width="1.12" height="8" fill="#8EB59A" />
+  <rect x="190" y="232" width="1.11" height="8" fill="#8EB59A" />
   <text x="450" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">196</text>
   <text x="525" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">2</text>
   <text x="610" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">8</text>
