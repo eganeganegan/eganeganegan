@@ -14,12 +14,12 @@ Computational Biology / Scientific Computing at Cornell University. I build tool
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/molecule.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/molecule.svg">
-  <img alt="Orthographic view of RCSB structure 1UBQ" src="assets/light/molecule.svg" width="760">
+  <img alt="Orthographic view of RCSB structure 3UBE" src="assets/light/molecule.svg" width="760">
 </picture>
 
-**[1UBQ](<https://www.rcsb.org/structure/1UBQ>)** · STRUCTURE OF UBIQUITIN REFINED AT 1.8 ANGSTROMS RESOLUTION
+**[3UBE](<https://www.rcsb.org/structure/3UBE>)** · Influenza hemagglutinin from the 2009 pandemic in complex with ligand LSTc
 
-X-RAY DIFFRACTION · 1.8 Å · 1 chain · 76 residues and 602 non-water atoms in the first deposited model.
+X-RAY DIFFRACTION · 2.150 Å · 18 chains · 2,978 residues and 23,710 non-water atoms in the first deposited model.
 
 <details>
 <summary>Terminal molecular snapshot · ProteinTTY</summary>
@@ -105,7 +105,7 @@ Hierarchical clustering of available repository features, including language com
   <img alt="Public repository activity and workflow status" src="assets/light/monitor.svg" width="760">
 </picture>
 
-Public GitHub data dated 2026-12-07 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
+Public GitHub data dated 2026-12-08 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
 
 <details>
 <summary>Activity and workflow details</summary>
