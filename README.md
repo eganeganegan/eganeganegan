@@ -14,12 +14,12 @@ Computational Biology / Scientific Computing at Cornell University. I build tool
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/molecule.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/molecule.svg">
-  <img alt="Orthographic view of RCSB structure 3UBE" src="assets/light/molecule.svg" width="760">
+  <img alt="Orthographic view of RCSB structure 4HHB" src="assets/light/molecule.svg" width="760">
 </picture>
 
-**[3UBE](<https://www.rcsb.org/structure/3UBE>)** · Influenza hemagglutinin from the 2009 pandemic in complex with ligand LSTc
+**[4HHB](<https://www.rcsb.org/structure/4HHB>)** · THE CRYSTAL STRUCTURE OF HUMAN DEOXYHAEMOGLOBIN AT 1.74 ANGSTROMS RESOLUTION
 
-X-RAY DIFFRACTION · 2.150 Å · 18 chains · 2,978 residues and 23,710 non-water atoms in the first deposited model.
+X-RAY DIFFRACTION · 1.74 Å · 4 chains · 580 residues and 4,558 non-water atoms in the first deposited model.
 
 <details>
 <summary>Terminal molecular snapshot · ProteinTTY</summary>
@@ -105,7 +105,7 @@ Hierarchical clustering of available repository features, including language com
   <img alt="Public repository activity and workflow status" src="assets/light/monitor.svg" width="760">
 </picture>
 
-Public GitHub data dated 2026-12-08 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
+Public GitHub data dated 2026-12-09 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
 
 <details>
 <summary>Activity and workflow details</summary>
@@ -114,7 +114,7 @@ Public GitHub data dated 2026-12-08 UTC. Commit counts cover the default branch 
 | :-- | --: | --: | --: | :-- | :-- | :-- | :-- |
 | [RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl>) | 0 | 0 | 1 | [v0.3.0](<https://github.com/eganeganegan/RibosomeAnalysis.jl/releases/tag/v0.3.0>) | [success](<https://github.com/eganeganegan/RibosomeAnalysis.jl/actions/runs/39061846096>) | 2026-11-15 | No |
 | [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>) | 0 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/ProteinTTY/actions/runs/40987683886>) | 2026-10-30 | No |
-| [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>) | 16 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/JlMol.jl/actions/runs/42893912886>) | 2026-11-11 | No |
+| [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>) | 15 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/JlMol.jl/actions/runs/42893912886>) | 2026-11-11 | No |
 | [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL>) | 0 | 0 | 0 | [v0.1.0](<https://github.com/eganeganegan/EnsembleQL/releases/tag/v0.1.0>) | [success](<https://github.com/eganeganegan/EnsembleQL/actions/runs/34245206316>) | 2026-09-11 | No |
 | [runwatch](<https://github.com/eganeganegan/runwatch>) | 2 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/runwatch/actions/runs/47249604528>) | 2026-11-28 | No |
 | [AOC-2026](<https://github.com/eganeganegan/AOC-2026>) | 3 | 0 | 0 | Unavailable | Unavailable | 2026-12-04 | No |
