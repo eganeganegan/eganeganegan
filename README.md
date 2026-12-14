@@ -14,12 +14,12 @@ Computational Biology / Scientific Computing at Cornell University. I build tool
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/molecule.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/molecule.svg">
-  <img alt="Orthographic view of RCSB structure 1UBQ" src="assets/light/molecule.svg" width="760">
+  <img alt="Orthographic view of RCSB structure 3UBE" src="assets/light/molecule.svg" width="760">
 </picture>
 
-**[1UBQ](<https://www.rcsb.org/structure/1UBQ>)** · STRUCTURE OF UBIQUITIN REFINED AT 1.8 ANGSTROMS RESOLUTION
+**[3UBE](<https://www.rcsb.org/structure/3UBE>)** · Influenza hemagglutinin from the 2009 pandemic in complex with ligand LSTc
 
-X-RAY DIFFRACTION · 1.8 Å · 1 chain · 76 residues and 602 non-water atoms in the first deposited model.
+X-RAY DIFFRACTION · 2.150 Å · 18 chains · 2,978 residues and 23,710 non-water atoms in the first deposited model.
 
 <details>
 <summary>Terminal molecular snapshot · ProteinTTY</summary>
@@ -105,7 +105,7 @@ Hierarchical clustering of available repository features, including language com
   <img alt="Public repository activity and workflow status" src="assets/light/monitor.svg" width="760">
 </picture>
 
-Public GitHub data dated 2026-12-13 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
+Public GitHub data dated 2026-12-14 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
 
 <details>
 <summary>Activity and workflow details</summary>
@@ -118,7 +118,7 @@ Public GitHub data dated 2026-12-13 UTC. Commit counts cover the default branch 
 | [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL>) | 0 | 0 | 0 | [v0.1.0](<https://github.com/eganeganegan/EnsembleQL/releases/tag/v0.1.0>) | [success](<https://github.com/eganeganegan/EnsembleQL/actions/runs/34245206316>) | 2026-09-11 | No |
 | [runwatch](<https://github.com/eganeganegan/runwatch>) | 2 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/runwatch/actions/runs/47249604528>) | 2026-11-28 | No |
 | [AOC-2026](<https://github.com/eganeganegan/AOC-2026>) | 3 | 0 | 0 | Unavailable | Unavailable | 2026-12-04 | No |
-| [MeshCompute](<https://github.com/eganeganegan/MeshCompute>) | 82 | 0 | 0 | Unavailable | [failure](<https://github.com/eganeganegan/MeshCompute/actions/runs/47782839530>) | 2026-12-01 | No |
+| [MeshCompute](<https://github.com/eganeganegan/MeshCompute>) | 82 | 0 | 0 | Unavailable | [failure](<https://github.com/eganeganegan/MeshCompute/actions/runs/49247434697>) | 2026-12-01 | No |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/commits.svg">
@@ -133,7 +133,7 @@ Public GitHub data dated 2026-12-13 UTC. Commit counts cover the default branch 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/contributions.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/contributions.svg">
-  <img alt="GitHub contribution heatmap. 675 contributions" src="assets/light/contributions.svg" width="760">
+  <img alt="GitHub contribution heatmap. 678 contributions" src="assets/light/contributions.svg" width="760">
 </picture>
 
 <details>
@@ -153,7 +153,7 @@ Public GitHub data dated 2026-12-13 UTC. Commit counts cover the default branch 
 | 2026-09 | 171 |
 | 2026-10 | 106 |
 | 2026-11 | 101 |
-| 2026-12 | 66 |
+| 2026-12 | 69 |
 
 </details>
 
