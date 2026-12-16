@@ -14,12 +14,12 @@ Computational Biology / Scientific Computing at Cornell University. I build tool
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/molecule.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/molecule.svg">
-  <img alt="Orthographic view of RCSB structure 4HHB" src="assets/light/molecule.svg" width="760">
+  <img alt="Orthographic view of RCSB structure 7K00" src="assets/light/molecule.svg" width="760">
 </picture>
 
-**[4HHB](<https://www.rcsb.org/structure/4HHB>)** · THE CRYSTAL STRUCTURE OF HUMAN DEOXYHAEMOGLOBIN AT 1.74 ANGSTROMS RESOLUTION
+**[7K00](<https://www.rcsb.org/structure/7K00>)** · Structure of the Bacterial Ribosome at 2 Angstrom Resolution
 
-X-RAY DIFFRACTION · 1.74 Å · 4 chains · 580 residues and 4,558 non-water atoms in the first deposited model.
+ELECTRON MICROSCOPY · 1.98 Å · 56 chains · 10,471 residues and 142,090 non-water atoms in the first deposited model.
 
 <details>
 <summary>Terminal molecular snapshot · ProteinTTY</summary>
@@ -42,11 +42,9 @@ ProteinTTY 0.14.0 / Cα trace. PNG exports [dark](assets/dark/molecule.png) · [
 | :-- | :-- | :-- | :-- | :-- |
 | [RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl>) | Structural biology | Julia | [2026-10-17](<https://github.com/eganeganegan/RibosomeAnalysis.jl/commit/2d7908bd482b6096e212266d22c010ae7a24efc0>) | [v0.3.0](<https://github.com/eganeganegan/RibosomeAnalysis.jl/releases/tag/v0.3.0>) |
 | [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>) | Scientific visualization | C++ | [2026-10-30](<https://github.com/eganeganegan/ProteinTTY/commit/9b00fafd32c704707ba11f402886e6cfa794c855>) | Unavailable |
-| [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>) | Scientific visualization | C++ | [2026-11-11](<https://github.com/eganeganegan/JlMol.jl/commit/f934236f7510faea980718f8a4c0e8970e340b5e>) | Unavailable |
 
 - **[RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl>)** · Julia tools for ribosomal structures, antibiotic binding sites, and molecular dynamics trajectories.
 - **[ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>)** · A C++ terminal viewer for molecular structures and trajectories.
-- **[JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>)** · A native molecular viewer with a scriptable Julia runtime.
 
 ### Scientific computing
 
@@ -69,8 +67,12 @@ ProteinTTY 0.14.0 / Cα trace. PNG exports [dark](assets/dark/molecule.png) · [
 | :-- | :-- | :-- | :-- | :-- |
 | [AOC-2026](<https://github.com/eganeganegan/AOC-2026>) | Unclassified | R | [2026-12-05](<https://github.com/eganeganegan/AOC-2026/commit/db88f871c2e8f3d79f8baaaa199cef03f6adc3a0>) | Unavailable |
 | [MeshCompute](<https://github.com/eganeganegan/MeshCompute>) | Unclassified | Rust | [2026-12-04](<https://github.com/eganeganegan/MeshCompute/commit/bb7e69c7795c0a5f462232bb29aa422e6ce72d96>) | Unavailable |
+| [MolVantage.jl](<https://github.com/eganeganegan/MolVantage.jl>) | Unclassified | C++ | [2026-12-15](<https://github.com/eganeganegan/MolVantage.jl/commit/fba1bdb1993152c60a0e83e7a9be76fc99453800>) | Unavailable |
+| [PDBQTFiles.jl](<https://github.com/eganeganegan/PDBQTFiles.jl>) | Unclassified | Julia | [2026-12-15](<https://github.com/eganeganegan/PDBQTFiles.jl/commit/704876b556651ee84a8be8fe86540fa055e316bb>) | Unavailable |
 
 - **[MeshCompute](<https://github.com/eganeganegan/MeshCompute>)** · A Rust platform for scheduling and running scientific and general-purpose batch jobs across heterogeneous macOS and Linux workers.
+- **[MolVantage.jl](<https://github.com/eganeganegan/MolVantage.jl>)** · like imagine pymol but if it was worse and used julia for scripting instead of python
+- **[PDBQTFiles.jl](<https://github.com/eganeganegan/PDBQTFiles.jl>)** · Read, inspect, and write AutoDock and AutoDock Vina PDBQT files in Julia
 
 <details>
 <summary>Repository metadata</summary>
@@ -79,11 +81,12 @@ ProteinTTY 0.14.0 / Cα trace. PNG exports [dark](assets/dark/molecule.png) · [
 | :-- | :-- | --: | :-- | :-- | :-- |
 | [RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl>) | Reproducible Julia workflows for ribosome structure, binding-site, interaction, and trajectory analysis. | 1 | MIT | bioinformatics, julia, molecular-dynamics, ribosome, structural-biology | No |
 | [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>) | Unavailable | 1 | MIT | Unavailable | No |
-| [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>) | like imagine pymol but if it was worse and used julia for scripting instead of python | 1 | MIT | Unavailable | No |
 | [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL>) | Unavailable | 1 | MIT | Unavailable | No |
 | [runwatch](<https://github.com/eganeganegan/runwatch>) | Unavailable | 0 | MIT | Unavailable | No |
 | [AOC-2026](<https://github.com/eganeganegan/AOC-2026>) | Unavailable | 0 | Unavailable | Unavailable | No |
 | [MeshCompute](<https://github.com/eganeganegan/MeshCompute>) | A Rust platform for scheduling and running scientific and general-purpose batch jobs across heterogeneous macOS and Linux workers. | 0 | MIT | batch-processing, distributed-computing, gpu-computing, heterogeneous-computing, job-scheduling, linux, macos, rust, scientific-computing | No |
+| [MolVantage.jl](<https://github.com/eganeganegan/MolVantage.jl>) | like imagine pymol but if it was worse and used julia for scripting instead of python | 1 | MIT | Unavailable | No |
+| [PDBQTFiles.jl](<https://github.com/eganeganegan/PDBQTFiles.jl>) | Read, inspect, and write AutoDock and AutoDock Vina PDBQT files in Julia | 1 | MIT | Unavailable | No |
 
 </details>
 
@@ -105,7 +108,7 @@ Hierarchical clustering of available repository features, including language com
   <img alt="Public repository activity and workflow status" src="assets/light/monitor.svg" width="760">
 </picture>
 
-Public GitHub data dated 2026-12-15 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
+Public GitHub data dated 2026-12-16 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
 
 <details>
 <summary>Activity and workflow details</summary>
@@ -114,11 +117,12 @@ Public GitHub data dated 2026-12-15 UTC. Commit counts cover the default branch 
 | :-- | --: | --: | --: | :-- | :-- | :-- | :-- |
 | [RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl>) | 0 | 0 | 1 | [v0.3.0](<https://github.com/eganeganegan/RibosomeAnalysis.jl/releases/tag/v0.3.0>) | [success](<https://github.com/eganeganegan/RibosomeAnalysis.jl/actions/runs/39061846096>) | 2026-11-15 | No |
 | [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY>) | 0 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/ProteinTTY/actions/runs/40987683886>) | 2026-10-30 | No |
-| [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl>) | 0 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/JlMol.jl/actions/runs/42893912886>) | 2026-11-11 | No |
 | [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL>) | 0 | 0 | 0 | [v0.1.0](<https://github.com/eganeganegan/EnsembleQL/releases/tag/v0.1.0>) | [success](<https://github.com/eganeganegan/EnsembleQL/actions/runs/34245206316>) | 2026-09-11 | No |
 | [runwatch](<https://github.com/eganeganegan/runwatch>) | 2 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/runwatch/actions/runs/47249604528>) | 2026-11-28 | No |
 | [AOC-2026](<https://github.com/eganeganegan/AOC-2026>) | 3 | 0 | 0 | Unavailable | Unavailable | 2026-12-04 | No |
 | [MeshCompute](<https://github.com/eganeganegan/MeshCompute>) | 82 | 0 | 0 | Unavailable | [failure](<https://github.com/eganeganegan/MeshCompute/actions/runs/49247434697>) | 2026-12-01 | No |
+| [MolVantage.jl](<https://github.com/eganeganegan/MolVantage.jl>) | 2 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/MolVantage.jl/actions/runs/42893912886>) | 2026-12-15 | No |
+| [PDBQTFiles.jl](<https://github.com/eganeganegan/PDBQTFiles.jl>) | 4 | 0 | 0 | Unavailable | [success](<https://github.com/eganeganegan/PDBQTFiles.jl/actions/runs/49567056204>) | 2026-12-15 | No |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/commits.svg">
@@ -133,7 +137,7 @@ Public GitHub data dated 2026-12-15 UTC. Commit counts cover the default branch 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/contributions.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/contributions.svg">
-  <img alt="GitHub contribution heatmap. 678 contributions" src="assets/light/contributions.svg" width="760">
+  <img alt="GitHub contribution heatmap. 689 contributions" src="assets/light/contributions.svg" width="760">
 </picture>
 
 <details>
@@ -152,8 +156,8 @@ Public GitHub data dated 2026-12-15 UTC. Commit counts cover the default branch 
 | 2026-08 | 51 |
 | 2026-09 | 171 |
 | 2026-10 | 106 |
-| 2026-11 | 101 |
-| 2026-12 | 69 |
+| 2026-11 | 105 |
+| 2026-12 | 76 |
 
 </details>
 
@@ -174,11 +178,12 @@ Lexed physical lines from available public default-branch revisions. Detected ve
 | :-- | --: | --: | --: | --: | --: |
 | [RibosomeAnalysis.jl](<https://github.com/eganeganegan/RibosomeAnalysis.jl/tree/2d7908bd482b6096e212266d22c010ae7a24efc0>) | 5270 | 3 | 421 | 50 | 196300 |
 | [ProteinTTY](<https://github.com/eganeganegan/ProteinTTY/tree/9b00fafd32c704707ba11f402886e6cfa794c855>) | 7377 | 6 | 589 | 53 | 362492 |
-| [JlMol.jl](<https://github.com/eganeganegan/JlMol.jl/tree/f934236f7510faea980718f8a4c0e8970e340b5e>) | 10470 | 66 | 1045 | 59 | 516119 |
 | [EnsembleQL](<https://github.com/eganeganegan/EnsembleQL/tree/ea4bd9da38f23d682d094f9bb885813f05678953>) | 6713 | 28 | 736 | 51 | 335098 |
 | [runwatch](<https://github.com/eganeganegan/runwatch/tree/bf950c14d823e824798157f1374d40d30cccedf4>) | 4258 | 25 | 63 | 14 | 150325 |
 | [AOC-2026](<https://github.com/eganeganegan/AOC-2026/tree/db88f871c2e8f3d79f8baaaa199cef03f6adc3a0>) | 85 | 4 | 13 | 3 | 3625 |
 | [MeshCompute](<https://github.com/eganeganegan/MeshCompute/tree/bb7e69c7795c0a5f462232bb29aa422e6ce72d96>) | 49065 | 225 | 2196 | 173 | 1790799 |
+| [MolVantage.jl](<https://github.com/eganeganegan/MolVantage.jl/tree/fba1bdb1993152c60a0e83e7a9be76fc99453800>) | 10836 | 69 | 1067 | 59 | 539543 |
+| [PDBQTFiles.jl](<https://github.com/eganeganegan/PDBQTFiles.jl/tree/704876b556651ee84a8be8fe86540fa055e316bb>) | 758 | 8 | 80 | 8 | 34015 |
 
 </details>
 
@@ -195,10 +200,10 @@ Lexed physical lines from available public default-branch revisions. Detected ve
 
 | Projects | Evidence type | Evidence |
 | :-- | :-- | :-- |
-| JlMol.jl / MeshCompute | Shared packages | libdl, linearalgebra |
-| JlMol.jl / ProteinTTY | Shared research domain | Scientific visualization |
+| MeshCompute / MolVantage.jl | Shared packages | libdl, linearalgebra |
 | MeshCompute / RibosomeAnalysis.jl | Shared packages | json3, linearalgebra, sha |
 | MeshCompute / runwatch | Shared packages | anyhow, libc, serde, serde-json, tokio, tracing |
+| RibosomeAnalysis.jl / PDBQTFiles.jl | Shared packages | documenter, printf |
 
 </details>
 
