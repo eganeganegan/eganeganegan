@@ -14,12 +14,12 @@ Computational Biology / Scientific Computing at Cornell University. I build tool
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/molecule.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/molecule.svg">
-  <img alt="Orthographic view of RCSB structure 7K00" src="assets/light/molecule.svg" width="760">
+  <img alt="Orthographic view of RCSB structure 4V9D" src="assets/light/molecule.svg" width="760">
 </picture>
 
-**[7K00](<https://www.rcsb.org/structure/7K00>)** · Structure of the Bacterial Ribosome at 2 Angstrom Resolution
+**[4V9D](<https://www.rcsb.org/structure/4V9D>)** · Structures of the bacterial ribosome in classical and hybrid states of tRNA binding
 
-ELECTRON MICROSCOPY · 1.98 Å · 56 chains · 10,471 residues and 142,090 non-water atoms in the first deposited model.
+X-RAY DIFFRACTION · 3.0 Å · 109 chains · 21,408 residues and 290,627 non-water atoms in the first deposited model.
 
 <details>
 <summary>Terminal molecular snapshot · ProteinTTY</summary>
@@ -108,7 +108,7 @@ Hierarchical clustering of available repository features, including language com
   <img alt="Public repository activity and workflow status" src="assets/light/monitor.svg" width="760">
 </picture>
 
-Public GitHub data dated 2026-12-16 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
+Public GitHub data dated 2026-12-17 UTC. Commit counts cover the default branch over 30 calendar days. Actions shows the latest accessible run for the configured CI workflow or default branch.
 
 <details>
 <summary>Activity and workflow details</summary>
