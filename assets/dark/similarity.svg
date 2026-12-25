@@ -1,56 +1,51 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="322" viewBox="0 0 760 322" role="img" aria-label="REPOSITORY SIMILARITY DENDROGRAM" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="298" viewBox="0 0 760 298" role="img" aria-label="REPOSITORY SIMILARITY DENDROGRAM" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
   <title>REPOSITORY SIMILARITY DENDROGRAM</title>
   <desc>Hierarchical clustering of observed repository features on a 0–1 distance scale.</desc>
-  <rect x="0.50" y="0.50" width="759" height="321" fill="#141B17" stroke="#303D35" />
+  <rect x="0.50" y="0.50" width="759" height="297" fill="#141B17" stroke="#303D35" />
   <rect x="1" y="1" width="758" height="30" fill="#0D1110" />
   <line x1="0" y1="31" x2="760" y2="31" stroke="#303D35" />
   <text x="14" y="20" fill="#8EB59A" font-size="12" text-anchor="start">REPOSITORY SIMILARITY DENDROGRAM</text>
-  <text x="746" y="20" fill="#91A196" font-size="10" text-anchor="end">8 REPOSITORIES</text>
-  <line x1="540.00" y1="123" x2="196.56" y2="123" stroke="#8EB59A" />
-  <line x1="540.00" y1="147" x2="196.56" y2="147" stroke="#829FAE" />
-  <line x1="196.56" y1="123" x2="196.56" y2="147" stroke="#91A196" />
-  <line x1="196.56" y1="135.00" x2="188.08" y2="135.00" stroke="#91A196" />
-  <line x1="540.00" y1="171" x2="188.08" y2="171" stroke="#BAA16F" />
-  <line x1="188.08" y1="135.00" x2="188.08" y2="171" stroke="#91A196" />
-  <line x1="540.00" y1="195" x2="172.53" y2="195" stroke="#AC9BB0" />
-  <line x1="540.00" y1="219" x2="172.53" y2="219" stroke="#8EB59A" />
-  <line x1="172.53" y1="195" x2="172.53" y2="219" stroke="#91A196" />
-  <line x1="540.00" y1="75" x2="166.77" y2="75" stroke="#8EB59A" />
-  <line x1="540.00" y1="99" x2="166.77" y2="99" stroke="#8EB59A" />
-  <line x1="166.77" y1="75" x2="166.77" y2="99" stroke="#91A196" />
-  <line x1="166.77" y1="87.00" x2="81.40" y2="87.00" stroke="#91A196" />
-  <line x1="188.08" y1="153.00" x2="81.40" y2="153.00" stroke="#91A196" />
-  <line x1="81.40" y1="87.00" x2="81.40" y2="153.00" stroke="#91A196" />
-  <line x1="81.40" y1="120.00" x2="72.53" y2="120.00" stroke="#91A196" />
-  <line x1="172.53" y1="207.00" x2="72.53" y2="207.00" stroke="#91A196" />
-  <line x1="72.53" y1="120.00" x2="72.53" y2="207.00" stroke="#91A196" />
-  <line x1="540.00" y1="51" x2="35.00" y2="51" stroke="#8EB59A" />
-  <line x1="72.53" y1="163.50" x2="35.00" y2="163.50" stroke="#91A196" />
-  <line x1="35.00" y1="51" x2="35.00" y2="163.50" stroke="#91A196" />
-  <text x="546.06" y="55" fill="#8EB59A" font-size="10" text-anchor="start">AOC-2026</text>
-  <text x="546.06" y="175" fill="#BAA16F" font-size="10" text-anchor="start">EnsembleQL</text>
-  <text x="546.06" y="79" fill="#8EB59A" font-size="10" text-anchor="start">MeshCompute</text>
-  <text x="546.06" y="127" fill="#8EB59A" font-size="10" text-anchor="start">MolVantage.jl</text>
-  <text x="546.06" y="223" fill="#8EB59A" font-size="10" text-anchor="start">PDBQTFiles.jl</text>
-  <text x="546.06" y="151" fill="#829FAE" font-size="10" text-anchor="start">ProteinTTY</text>
-  <text x="546.06" y="199" fill="#AC9BB0" font-size="10" text-anchor="start">RibosomeAnalysis.jl</text>
-  <text x="546.06" y="103" fill="#8EB59A" font-size="10" text-anchor="start">runwatch</text>
-  <line x1="540.00" y1="261" x2="540.00" y2="265" stroke="#91A196" />
-  <text x="540.00" y="277" fill="#91A196" font-size="9" text-anchor="middle">0.00</text>
-  <line x1="413.75" y1="261" x2="413.75" y2="265" stroke="#91A196" />
-  <text x="413.75" y="277" fill="#91A196" font-size="9" text-anchor="middle">0.25</text>
-  <line x1="287.50" y1="261" x2="287.50" y2="265" stroke="#91A196" />
-  <text x="287.50" y="277" fill="#91A196" font-size="9" text-anchor="middle">0.50</text>
-  <line x1="161.25" y1="261" x2="161.25" y2="265" stroke="#91A196" />
-  <text x="161.25" y="277" fill="#91A196" font-size="9" text-anchor="middle">0.75</text>
-  <line x1="35.00" y1="261" x2="35.00" y2="265" stroke="#91A196" />
-  <text x="35.00" y="277" fill="#91A196" font-size="9" text-anchor="middle">1.00</text>
-  <line x1="35" y1="261" x2="540" y2="261" stroke="#303D35" />
-  <text x="562" y="274" fill="#91A196" font-size="9" text-anchor="start">linkage distance</text>
-  <text x="19" y="293" fill="#8EB59A" font-size="10" text-anchor="start">HPC and systems</text>
-  <text x="265" y="293" fill="#BAA16F" font-size="10" text-anchor="start">Molecular simulation</text>
-  <text x="511" y="293" fill="#829FAE" font-size="10" text-anchor="start">Scientific visualization</text>
-  <text x="19" y="311" fill="#AC9BB0" font-size="10" text-anchor="start">Structural biology</text>
-  <text x="265" y="311" fill="#8EB59A" font-size="10" text-anchor="start">Unclassified</text>
+  <text x="746" y="20" fill="#91A196" font-size="10" text-anchor="end">7 REPOSITORIES</text>
+  <line x1="540.00" y1="123" x2="195.71" y2="123" stroke="#AC9BB0" />
+  <line x1="540.00" y1="147" x2="195.71" y2="147" stroke="#BAA16F" />
+  <line x1="195.71" y1="123" x2="195.71" y2="147" stroke="#91A196" />
+  <line x1="195.71" y1="135.00" x2="187.92" y2="135.00" stroke="#91A196" />
+  <line x1="540.00" y1="171" x2="187.92" y2="171" stroke="#8EB59A" />
+  <line x1="187.92" y1="135.00" x2="187.92" y2="171" stroke="#91A196" />
+  <line x1="540.00" y1="75" x2="171.95" y2="75" stroke="#AC9BB0" />
+  <line x1="540.00" y1="99" x2="171.95" y2="99" stroke="#829FAE" />
+  <line x1="171.95" y1="75" x2="171.95" y2="99" stroke="#91A196" />
+  <line x1="171.95" y1="87.00" x2="79.79" y2="87.00" stroke="#91A196" />
+  <line x1="187.92" y1="153.00" x2="79.79" y2="153.00" stroke="#91A196" />
+  <line x1="79.79" y1="87.00" x2="79.79" y2="153.00" stroke="#91A196" />
+  <line x1="79.79" y1="120.00" x2="70.83" y2="120.00" stroke="#91A196" />
+  <line x1="540.00" y1="195" x2="70.83" y2="195" stroke="#AC9BB0" />
+  <line x1="70.83" y1="120.00" x2="70.83" y2="195" stroke="#91A196" />
+  <line x1="540.00" y1="51" x2="35.00" y2="51" stroke="#AC9BB0" />
+  <line x1="70.83" y1="157.50" x2="35.00" y2="157.50" stroke="#91A196" />
+  <line x1="35.00" y1="51" x2="35.00" y2="157.50" stroke="#91A196" />
+  <text x="546.06" y="55" fill="#AC9BB0" font-size="10" text-anchor="start">AOC-2026</text>
+  <text x="546.06" y="175" fill="#8EB59A" font-size="10" text-anchor="start">EnsembleQL</text>
+  <text x="546.06" y="199" fill="#AC9BB0" font-size="10" text-anchor="start">MeshCompute</text>
+  <text x="546.06" y="127" fill="#AC9BB0" font-size="10" text-anchor="start">MolVantage.jl</text>
+  <text x="546.06" y="79" fill="#AC9BB0" font-size="10" text-anchor="start">Pdbqt.jl</text>
+  <text x="546.06" y="151" fill="#BAA16F" font-size="10" text-anchor="start">ProteinTTY</text>
+  <text x="546.06" y="103" fill="#829FAE" font-size="10" text-anchor="start">RibosomeAnalysis.jl</text>
+  <line x1="540.00" y1="237" x2="540.00" y2="241" stroke="#91A196" />
+  <text x="540.00" y="253" fill="#91A196" font-size="9" text-anchor="middle">0.00</text>
+  <line x1="413.75" y1="237" x2="413.75" y2="241" stroke="#91A196" />
+  <text x="413.75" y="253" fill="#91A196" font-size="9" text-anchor="middle">0.25</text>
+  <line x1="287.50" y1="237" x2="287.50" y2="241" stroke="#91A196" />
+  <text x="287.50" y="253" fill="#91A196" font-size="9" text-anchor="middle">0.50</text>
+  <line x1="161.25" y1="237" x2="161.25" y2="241" stroke="#91A196" />
+  <text x="161.25" y="253" fill="#91A196" font-size="9" text-anchor="middle">0.75</text>
+  <line x1="35.00" y1="237" x2="35.00" y2="241" stroke="#91A196" />
+  <text x="35.00" y="253" fill="#91A196" font-size="9" text-anchor="middle">1.00</text>
+  <line x1="35" y1="237" x2="540" y2="237" stroke="#303D35" />
+  <text x="562" y="250" fill="#91A196" font-size="9" text-anchor="start">linkage distance</text>
+  <text x="19" y="269" fill="#8EB59A" font-size="10" text-anchor="start">Molecular simulation</text>
+  <text x="265" y="269" fill="#BAA16F" font-size="10" text-anchor="start">Scientific visualization</text>
+  <text x="511" y="269" fill="#829FAE" font-size="10" text-anchor="start">Structural biology</text>
+  <text x="19" y="287" fill="#AC9BB0" font-size="10" text-anchor="start">Unclassified</text>
 </svg>

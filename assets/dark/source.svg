@@ -6,7 +6,7 @@
   <rect x="1" y="1" width="758" height="30" fill="#0D1110" />
   <line x1="0" y1="31" x2="760" y2="31" stroke="#303D35" />
   <text x="14" y="20" fill="#8EB59A" font-size="12" text-anchor="start">SOURCE-CODE COMPOSITION</text>
-  <text x="746" y="20" fill="#91A196" font-size="10" text-anchor="end">8/8 SCANNED</text>
+  <text x="746" y="20" fill="#91A196" font-size="10" text-anchor="end">7/7 SCANNED</text>
   <text x="14" y="48" fill="#91A196" font-size="9" text-anchor="start">LANGUAGE</text>
   <text x="190" y="48" fill="#91A196" font-size="9" text-anchor="start">SOURCE LINES</text>
   <text x="450" y="48" fill="#91A196" font-size="9" text-anchor="start">CODE</text>
@@ -16,76 +16,76 @@
   <text x="14" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">Rust</text>
   <rect x="190" y="64" width="238" height="8" fill="#0D1110" />
   <rect x="190" y="64" width="238.00" height="8" fill="#8EB59A" />
-  <text x="450" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">41,997</text>
-  <text x="525" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">166</text>
-  <text x="610" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">1,321</text>
-  <text x="694" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">115</text>
+  <text x="450" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">37,824</text>
+  <text x="525" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">144</text>
+  <text x="610" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">1,267</text>
+  <text x="694" y="73" fill="#C4D0C7" font-size="10" text-anchor="start">102</text>
   <text x="14" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">C++</text>
   <rect x="190" y="88" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="88" width="114.94" height="8" fill="#8EB59A" />
+  <rect x="190" y="88" width="127.62" height="8" fill="#8EB59A" />
   <text x="450" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">20,282</text>
   <text x="525" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">56</text>
   <text x="610" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">1,659</text>
   <text x="694" y="97" fill="#C4D0C7" font-size="10" text-anchor="start">110</text>
   <text x="14" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">Python</text>
   <rect x="190" y="112" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="112" width="78.32" height="8" fill="#8EB59A" />
-  <text x="450" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">13,821</text>
-  <text x="525" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">71</text>
+  <rect x="190" y="112" width="86.76" height="8" fill="#8EB59A" />
+  <text x="450" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">13,788</text>
+  <text x="525" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">68</text>
   <text x="610" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">1,419</text>
   <text x="694" y="121" fill="#C4D0C7" font-size="10" text-anchor="start">76</text>
   <text x="14" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">Julia</text>
   <rect x="190" y="136" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="136" width="42.34" height="8" fill="#8EB59A" />
-  <text x="450" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">7,472</text>
-  <text x="525" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">21</text>
-  <text x="610" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">610</text>
-  <text x="694" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">73</text>
+  <rect x="190" y="136" width="51.20" height="8" fill="#8EB59A" />
+  <text x="450" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">8,137</text>
+  <text x="525" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">23</text>
+  <text x="610" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">659</text>
+  <text x="694" y="145" fill="#C4D0C7" font-size="10" text-anchor="start">77</text>
   <text x="14" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">C/C++ headers</text>
   <rect x="190" y="160" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="160" width="5.87" height="8" fill="#8EB59A" />
+  <rect x="190" y="160" width="6.51" height="8" fill="#8EB59A" />
   <text x="450" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">1,035</text>
   <text x="525" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">32</text>
   <text x="610" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">195</text>
   <text x="694" y="169" fill="#C4D0C7" font-size="10" text-anchor="start">21</text>
   <text x="14" y="193" fill="#C4D0C7" font-size="10" text-anchor="start">CMake</text>
   <rect x="190" y="184" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="184" width="3.36" height="8" fill="#8EB59A" />
+  <rect x="190" y="184" width="3.73" height="8" fill="#8EB59A" />
   <text x="450" y="193" fill="#C4D0C7" font-size="10" text-anchor="start">593</text>
   <text x="525" y="193" fill="#C4D0C7" font-size="10" text-anchor="start">18</text>
   <text x="610" y="193" fill="#C4D0C7" font-size="10" text-anchor="start">43</text>
   <text x="694" y="193" fill="#C4D0C7" font-size="10" text-anchor="start">7</text>
   <text x="14" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">C</text>
   <rect x="190" y="208" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="208" width="1.33" height="8" fill="#8EB59A" />
+  <rect x="190" y="208" width="1.48" height="8" fill="#8EB59A" />
   <text x="450" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">235</text>
   <text x="525" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">2</text>
   <text x="610" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">3</text>
   <text x="694" y="217" fill="#C4D0C7" font-size="10" text-anchor="start">4</text>
   <text x="14" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">Objective-C / MATLAB</text>
   <rect x="190" y="232" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="232" width="1.11" height="8" fill="#8EB59A" />
+  <rect x="190" y="232" width="1.23" height="8" fill="#8EB59A" />
   <text x="450" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">196</text>
   <text x="525" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">2</text>
   <text x="610" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">8</text>
   <text x="694" y="241" fill="#C4D0C7" font-size="10" text-anchor="start">1</text>
   <text x="14" y="265" fill="#C4D0C7" font-size="10" text-anchor="start">SQL</text>
   <rect x="190" y="256" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="256" width="0.75" height="8" fill="#8EB59A" />
+  <rect x="190" y="256" width="0.84" height="8" fill="#8EB59A" />
   <text x="450" y="265" fill="#C4D0C7" font-size="10" text-anchor="start">133</text>
   <text x="525" y="265" fill="#C4D0C7" font-size="10" text-anchor="start">0</text>
   <text x="610" y="265" fill="#C4D0C7" font-size="10" text-anchor="start">5</text>
   <text x="694" y="265" fill="#C4D0C7" font-size="10" text-anchor="start">3</text>
   <text x="14" y="289" fill="#C4D0C7" font-size="10" text-anchor="start">R</text>
   <rect x="190" y="280" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="280" width="0.48" height="8" fill="#8EB59A" />
+  <rect x="190" y="280" width="0.53" height="8" fill="#8EB59A" />
   <text x="450" y="289" fill="#C4D0C7" font-size="10" text-anchor="start">85</text>
   <text x="525" y="289" fill="#C4D0C7" font-size="10" text-anchor="start">4</text>
   <text x="610" y="289" fill="#C4D0C7" font-size="10" text-anchor="start">13</text>
   <text x="694" y="289" fill="#C4D0C7" font-size="10" text-anchor="start">3</text>
   <text x="14" y="313" fill="#C4D0C7" font-size="10" text-anchor="start">JavaScript</text>
   <rect x="190" y="304" width="238" height="8" fill="#0D1110" />
-  <rect x="190" y="304" width="0.28" height="8" fill="#8EB59A" />
+  <rect x="190" y="304" width="0.31" height="8" fill="#8EB59A" />
   <text x="450" y="313" fill="#C4D0C7" font-size="10" text-anchor="start">50</text>
   <text x="525" y="313" fill="#C4D0C7" font-size="10" text-anchor="start">0</text>
   <text x="610" y="313" fill="#C4D0C7" font-size="10" text-anchor="start">0</text>
